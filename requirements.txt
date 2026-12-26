@@ -1,0 +1,12 @@
+# For the simulation
+numpy
+mujoco>=4.2
+
+# For the window
+opencv-python
+
+# For filming
+imageio
+imageio-ffmpeg
+pillow
+scipy

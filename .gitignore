@@ -1,0 +1,27 @@
+# Private or unrelated local files
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# FreeCAD temporary files
+*.FCBak
+*.FCStd1
+
+# Windows
+desktop.ini
+Thumbs.db
+
+# Generated files
+sim/out/
+MUJOCO_LOG.TXT
+media/blender/run.npz
+media/blender/course.json
+media/blender/care.csv
+media/blender/look*
+
+# Video and sound (on the release page; the scripts in media/ remake them)
+*.mp4
+*.wav

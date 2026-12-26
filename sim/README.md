@@ -40,7 +40,7 @@ The robot in the MuJoCo physics simulator, with the shapes and weights from the 
 
 ## Results
 
-`python sim\checks.py --tries 50` on 2026-12-25, with the FreeCAD body. Every try has its own weights, motor strengths and wind.
+`python sim\checks.py --tries 50` on 2026-12-25, with the FreeCAD body. Every try has its own weights, motor strengths and wind. [GitHub](https://github.com/KD-27/acrobat-robot/actions) runs the same tests after every change to the simulation. Its computers round numbers slightly differently, so a result can differ by a try or two.
 
 | Test | Passed | Usual result |
 |---|---|---|
@@ -55,7 +55,7 @@ The robot in the MuJoCo physics simulator, with the shapes and weights from the 
 | Wheels to flying and back, twice | 50 of 50 | |
 | Climb 8 rungs up and 4 down, backflip off | 50 of 50 | |
 | The same climb, with the physics calculated twice as finely | 50 of 50 | |
-| Wheels, flight, ladder, off again and back onto its wheels | 48 of 50 | |
+| Wheels, flight, ladder, off again and back onto its wheels | 48 of 50 | 46 of 50 on GitHub |
 | Mixes: flip over the gap, jet drive, corkscrew, dive, backflip onto its wheels | 49 of 50 | Jet drive 7.0 m/s |
 | The whole show, without a reset | 50 of 50 | 197 s |
 | The whole obstacle course, without touching anything | 50 of 50 | 131 s |

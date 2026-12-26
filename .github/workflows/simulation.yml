@@ -1,0 +1,32 @@
+name: Simulation
+on:
+  push:
+    paths: ["design.py", "cad/export/**", "sim/**", ".github/workflows/simulation.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {name: On its wheels, tests: stand keys shows flips leap --tries 20}
+          - {name: As a drone, tests: hover tricks rush change --tries 20}
+          - {name: As a climber, tests: climb fine leave --tries 20}
+          - {name: Mixes, tests: combos --tries 20}
+          - {name: Obstacle course, tests: course --tries 20}
+          - {name: Whole routine, tests: whole --tries 10}
+          - {name: You take over, tests: takeover --tries 20}
+          - {name: Must fail, tests: heavy weak}
+    name: ${{ matrix.name }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.14"}
+      - name: Install the simulator
+        run: pip install -q numpy "mujoco>=4.2"
+      - name: Test
+        run: python sim/checks.py ${{ matrix.tests }} --cores 4

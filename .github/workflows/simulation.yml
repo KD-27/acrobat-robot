@@ -13,13 +13,13 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {name: On its wheels, tests: stand keys shows flips leap --tries 20}
-          - {name: As a drone, tests: hover tricks rush change --tries 20}
-          - {name: As a climber, tests: climb fine leave --tries 20}
-          - {name: Mixes, tests: combos --tries 20}
-          - {name: Obstacle course, tests: course --tries 20}
-          - {name: Whole routine, tests: whole --tries 10}
-          - {name: You take over, tests: takeover --tries 20}
+          - {name: On its wheels, tests: stand keys shows flips leap --tries 50}
+          - {name: As a drone, tests: hover tricks rush change --tries 50}
+          - {name: As a climber, tests: climb fine leave --tries 50}
+          - {name: Mixes, tests: combos --tries 50}
+          - {name: Obstacle course, tests: course --tries 50}
+          - {name: Whole routine, tests: whole --tries 50}
+          - {name: You take over, tests: takeover --tries 50}
           - {name: Must fail, tests: heavy weak}
     name: ${{ matrix.name }}
     steps:
